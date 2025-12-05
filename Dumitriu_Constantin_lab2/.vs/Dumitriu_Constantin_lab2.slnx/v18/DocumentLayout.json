@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2947A95F-4B77-4F5B-8390-AE43A0BF3657}|GrpcCustomersService\\GrpcCustomersService.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\grpccustomersservice\\services\\grpccrudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947A95F-4B77-4F5B-8390-AE43A0BF3657}|GrpcCustomersService\\GrpcCustomersService.csproj|solutionrelative:grpccustomersservice\\services\\grpccrudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\controllers\\customersgrpccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\controllers\\customersgrpccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\protos\\customerscrud.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\protos\\customerscrud.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\views\\customersgrpc\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\views\\customersgrpc\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\views\\customersgrpc\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\views\\customersgrpc\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\dumitriu_constantin_lab2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\views\\customersgrpc\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\views\\customersgrpc\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\views\\customersgrpc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\views\\customersgrpc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947A95F-4B77-4F5B-8390-AE43A0BF3657}|GrpcCustomersService\\GrpcCustomersService.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\grpccustomersservice\\protos\\customerscrud.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{2947A95F-4B77-4F5B-8390-AE43A0BF3657}|GrpcCustomersService\\GrpcCustomersService.csproj|solutionrelative:grpccustomersservice\\protos\\customerscrud.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\dumitriu_constantin_lab2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{79C0F5BB-36FD-BB29-7CDE-D034EFB17868}|Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj|solutionrelative:dumitriu_constantin_lab2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947A95F-4B77-4F5B-8390-AE43A0BF3657}|GrpcCustomersService\\GrpcCustomersService.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\grpccustomersservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2947A95F-4B77-4F5B-8390-AE43A0BF3657}|GrpcCustomersService\\GrpcCustomersService.csproj|solutionrelative:grpccustomersservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2947A95F-4B77-4F5B-8390-AE43A0BF3657}|GrpcCustomersService\\GrpcCustomersService.csproj|d:\\titi scoala\\master\\medii avansate\\lab7\\lab7\\dumitriu_constantin_lab2\\grpccustomersservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2947A95F-4B77-4F5B-8390-AE43A0BF3657}|GrpcCustomersService\\GrpcCustomersService.csproj|solutionrelative:grpccustomersservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Edit.cshtml",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Edit.cshtml",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Edit.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAD4vxoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T08:22:53.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Delete.cshtml",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Delete.cshtml",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T17:24:07.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Create.cshtml",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Create.cshtml",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Create.cshtml",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAWwBgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T15:50:53.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomersGrpcController.cs",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Controllers\\CustomersGrpcController.cs",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Controllers\\CustomersGrpcController.cs",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Controllers\\CustomersGrpcController.cs",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Controllers\\CustomersGrpcController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAA5wE4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:38:47.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GrpcCRUDService.cs",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\GrpcCustomersService\\Services\\GrpcCRUDService.cs",
+              "RelativeDocumentMoniker": "GrpcCustomersService\\Services\\GrpcCRUDService.cs",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\GrpcCustomersService\\Services\\GrpcCRUDService.cs",
+              "RelativeToolTip": "GrpcCustomersService\\Services\\GrpcCRUDService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wC8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:25:27.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "customersCRUD.proto",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Protos\\customersCRUD.proto",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Protos\\customersCRUD.proto",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Protos\\customersCRUD.proto",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Protos\\customersCRUD.proto",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-12-04T15:53:02.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Models\\Customer.cs",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Models\\Customer.cs",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Models\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:53:53.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Index.cshtml",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Index.cshtml",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Index.cshtml",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Views\\CustomersGrpc\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAIBJwC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T15:48:30.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dumitriu_Constantin_lab2.csproj",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T15:36:46.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "customersCRUD.proto",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\GrpcCustomersService\\Protos\\customersCRUD.proto",
+              "RelativeDocumentMoniker": "GrpcCustomersService\\Protos\\customersCRUD.proto",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\GrpcCustomersService\\Protos\\customersCRUD.proto",
+              "RelativeToolTip": "GrpcCustomersService\\Protos\\customersCRUD.proto",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-12-04T13:36:50.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Dumitriu_Constantin_lab2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\Dumitriu_Constantin_lab2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Dumitriu_Constantin_lab2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T15:51:41.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\GrpcCustomersService\\appsettings.json",
+              "RelativeDocumentMoniker": "GrpcCustomersService\\appsettings.json",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\GrpcCustomersService\\appsettings.json",
+              "RelativeToolTip": "GrpcCustomersService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T15:25:05.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\GrpcCustomersService\\Program.cs",
+              "RelativeDocumentMoniker": "GrpcCustomersService\\Program.cs",
+              "ToolTip": "D:\\Titi scoala\\master\\medii avansate\\lab7\\lab7\\Dumitriu_Constantin_lab2\\GrpcCustomersService\\Program.cs",
+              "RelativeToolTip": "GrpcCustomersService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:44:22.485Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
